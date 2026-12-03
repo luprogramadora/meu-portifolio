@@ -355,3 +355,130 @@ body {
     border: 1px solid #a78bfa;
     color: #c4b5fd;
 }
+/* SEÇÃO DE HABILIDADES */
+
+#habilidades {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#habilidades h2 {
+    font-size: 36px;
+    color: #c4b5fd;
+    margin-bottom: 15px;
+}
+
+.subtitulo-habilidades {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-bottom: 35px;
+}
+
+/* ORGANIZAÇÃO DOS CARTÕES */
+
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* ESTILO DOS CARTÕES */
+
+.habilidade-card {
+    background: linear-gradient(145deg, #171c30, #101425);
+    border: 1px solid #35304e;
+    border-radius: 20px;
+    padding: 30px 20px;
+    transition: 0.3s ease;
+    box-shadow: 0 5px 15px #00000033;
+}
+
+.habilidade-card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 0 25px #9333ea55;
+}
+
+.habilidade-card i {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.habilidade-card h3 {
+    color: #f8fafc;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.habilidade-card p {
+    color: #94a3b8;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.habilidade-card span {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 7px 14px;
+    border-radius: 20px;
+    background: #252039;
+    color: #c4b5fd;
+    font-size: 11px;
+}
+
+/* CORES DOS ÍCONES */
+
+.habilidade-card .fa-html5 {
+    color: #f97316;
+}
+
+.habilidade-card .fa-css3-alt {
+    color: #38bdf8;
+}
+
+.habilidade-card .fa-js {
+    color: #facc15;
+}
+
+.habilidade-card .fa-github {
+    color: #f8fafc;
+}
+
+.habilidade-card .fa-code {
+    color: #38bdf8;
+}
+
+.habilidade-card .fa-mobile-screen {
+    color: #c084fc;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 768px) {
+    .habilidades-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .habilidades-grid {
+        grid-template-columns: 1fr;
+    }
+
+    #habilidades h2 {
+        font-size: 28px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .habilidade-card {
+        transition: none;
+    }
+
+    .habilidade-card:hover {
+        transform: none;
+    }
+}
