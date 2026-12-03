@@ -285,3 +285,73 @@ button, input, textarea {
         width: 140px;
     }
 }
+/* NOVO VISUAL PROFISSIONAL */
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+#inicio {
+    padding: 90px 20px 70px;
+    text-align: center;
+}
+
+#inicio .boas-vindas {
+    color: #a78bfa;
+    font-size: 13px;
+    letter-spacing: 4px;
+    font-weight: 500;
+}
+
+#inicio .nome-profissional {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 700;
+    background: linear-gradient(90deg, #c084fc, #60a5fa);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    margin: 15px 0;
+}
+
+#inicio h2 {
+    font-size: 23px;
+    color: #e2e8f0;
+}
+
+#inicio .descricao-inicio {
+    max-width: 650px;
+    margin: 20px auto;
+    font-size: 16px;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+/* BOTÕES PROFISSIONAIS */
+
+.botoes-inicio {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.botoes-inicio a {
+    padding: 14px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-projetos {
+    background: linear-gradient(90deg, #9333ea, #6366f1);
+    color: white;
+    box-shadow: 0 0 20px #9333ea55;
+}
+
+.botoes-inicio a:not(.btn-projetos) {
+    border: 1px solid #a78bfa;
+    color: #c4b5fd;
+}
