@@ -482,3 +482,133 @@ body {
         transform: none;
     }
 }
+/* PROJETOS PROFISSIONAIS */
+
+#projetos {
+    padding: 70px 20px;
+}
+
+.subtitulo-projetos {
+    color: #b8b8d0;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.projetos-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.projeto {
+    background: #1b1e32;
+    border: 1px solid #6650a4;
+    border-radius: 20px;
+    padding: 22px;
+    text-align: left;
+    transition: 0.4s ease;
+}
+
+.projeto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 25px #8b5cf655;
+    border-color: #a78bfa;
+}
+
+.capa-projeto {
+    height: 180px;
+    background: linear-gradient(135deg, #312060, #192b50);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.capa-projeto i {
+    font-size: 65px;
+    color: #c4b5fd;
+}
+
+.capa-acs {
+    background: linear-gradient(135deg, #181818, #713c12);
+}
+
+.capa-acs i {
+    color: #fb923c;
+}
+
+.projeto h3 {
+    font-size: 24px;
+    color: #e0d7ff;
+}
+
+.projeto p {
+    color: #c4c4d4;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.tecnologias {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.tecnologias span {
+    background: #8b5cf620;
+    color: #c4b5fd;
+    border-radius: 20px;
+    padding: 6px 12px;
+    font-size: 12px;
+}
+
+.botoes-projeto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+}
+
+.botoes-projeto a {
+    padding: 12px 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.botoes-projeto .botao {
+    background: linear-gradient(135deg, #7c3aed, #6366f1);
+    color: white;
+}
+
+.botao-codigo {
+    border: 1px solid #a78bfa;
+    color: #c4b5fd;
+}
+
+.botao-codigo:hover {
+    background: #7c3aed;
+    color: white;
+}
+
+.status-projeto {
+    color: #fbbf24;
+    font-size: 13px;
+}
+
+/* ADAPTAÇÃO PARA CELULAR */
+
+@media (max-width: 768px) {
+    .projetos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .capa-projeto {
+        height: 150px;
+    }
+}
