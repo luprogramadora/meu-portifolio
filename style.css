@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 body {
     background-color: #11121c;
     color: #f5f5f5;
@@ -248,6 +249,37 @@ footer {
     .projeto {
         width: 100%;
     }
+
+    /* TIPOGRAFIA PROFISSIONAL */
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    line-height: 1.2;
+}
+
+p {
+    line-height: 1.8;
+    font-weight: 400;
+}
+
+nav a {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+}
+
+button, input, textarea {
+    font-family: 'Poppins', sans-serif;
+}
 
     .redes a {
         width: 140px;
