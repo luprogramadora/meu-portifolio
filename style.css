@@ -482,15 +482,16 @@ body {
         transform: none;
     }
 }
-/* PROJETOS PROFISSIONAIS */
+
+    /* PROJETOS PROFISSIONAIS */
 
 #projetos {
     padding: 70px 20px;
+    text-align: center;
 }
 
 .subtitulo-projetos {
     color: #b8b8d0;
-    text-align: center;
     margin-bottom: 35px;
 }
 
@@ -499,15 +500,22 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 25px;
     max-width: 1000px;
-    margin: auto;
+    width: 100%;
+    margin: 30px auto;
 }
 
 .projeto {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
     background: #1b1e32;
     border: 1px solid #6650a4;
     border-radius: 20px;
     padding: 22px;
     text-align: left;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
     transition: 0.4s ease;
 }
 
@@ -517,28 +525,32 @@ body {
     border-color: #a78bfa;
 }
 
+/* IMAGENS DOS PROJETOS */
+
 .capa-projeto {
-    height: 180px;
-    background: linear-gradient(135deg, #312060, #192b50);
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    background: #171829;
     border-radius: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    overflow: hidden;
     margin-bottom: 20px;
 }
 
-.capa-projeto i {
-    font-size: 65px;
-    color: #c4b5fd;
+.capa-projeto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.4s ease;
 }
 
-.capa-acs {
-    background: linear-gradient(135deg, #181818, #713c12);
+.projeto:hover img {
+    transform: scale(1.04);
 }
 
-.capa-acs i {
-    color: #fb923c;
-}
+/* TEXTOS */
 
 .projeto h3 {
     font-size: 24px;
@@ -550,6 +562,8 @@ body {
     font-size: 15px;
     line-height: 1.7;
 }
+
+/* TECNOLOGIAS */
 
 .tecnologias {
     display: flex;
@@ -566,11 +580,14 @@ body {
     font-size: 12px;
 }
 
+/* BOTÕES DOS PROJETOS */
+
 .botoes-projeto {
     display: flex;
     flex-wrap: wrap;
     gap: 12px;
     align-items: center;
+    margin-top: auto;
 }
 
 .botoes-projeto a {
@@ -578,11 +595,14 @@ body {
     border-radius: 25px;
     text-decoration: none;
     font-size: 14px;
+    margin: 0;
     transition: 0.3s;
 }
 
 .botoes-projeto .botao {
-    background: linear-gradient(135deg, #7c3aed, #6366f1);
+    background: linear-gradient(
+        135deg, #7c3aed, #6366f1
+    );
     color: white;
 }
 
@@ -601,121 +621,79 @@ body {
     font-size: 13px;
 }
 
-/* ADAPTAÇÃO PARA CELULAR */
+/* RESPONSIVIDADE PARA CELULAR */
 
-@media (max-width: 768px) {
-    .projetos-container {
-        grid-template-columns: 1fr;
-    }
-
-    .capa-projeto {
-        height: 150px;
-    }
-}
-/* Imagens dos projetos */
-
-.projeto img {
-    width: 100%;
-    height: 220px;
-    object-fit: cover;
-    object-position: top;
-    border-radius: 12px;
-    display: block;
-    transition: transform 0.4s ease;
-}
-
-.projeto:hover img {
-    transform: scale(1.04);
-}
-
-/* Espaçamento entre os projetos */
-
-.projetos-container {
-    gap: 25px;
-}
-
-/* Ajuste para celular */
-
-@media (max-width: 768px) {
-    .projeto img {
-        height: 180px;
-    }
-}
-/* Corrigir tamanho dos cartões */
-
-.projetos-container {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 25px;
-    max-width: 1000px;
-    margin: 30px auto;
-}
-
-.projeto {
-    min-width: 0;
-    overflow: hidden;
-}
-
-.projeto img {
-    position: static !important;
-    width: 100% !important;
-    max-width: 100% !important;
-    height: 200px !important;
-    object-fit: cover;
-    display: block;
-    border-radius: 10px;
-}
-
-/* Versão para celular */
-
-@media (max-width: 768px) {
-    .projetos-container {
-        grid-template-columns: 1fr;
-    }
-}
 @media (max-width: 768px) {
 
     .habilidades-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 15px;
+        gap: 12px;
     }
 
     .habilidade-card {
         padding: 20px 10px;
+        min-width: 0;
     }
 
-}
-/* PROJETOS RESPONSIVOS */
+    .habilidade-card h3 {
+        font-size: 17px;
+    }
 
-@media (max-width: 768px) {
+    .habilidade-card p {
+        font-size: 12px;
+    }
+
+    .habilidade-card i {
+        font-size: 35px;
+    }
+
+    #projetos {
+        padding: 50px 15px;
+    }
 
     .projetos-container {
-        display: grid;
         grid-template-columns: 1fr;
         gap: 25px;
     }
 
     .projeto {
         width: 100%;
-        max-width: 100%;
-        box-sizing: border-box;
-        padding: 20px;
+        padding: 18px;
     }
 
-    .capa-projeto {
-        width: 100%;
+    .projeto h3 {
+        font-size: 22px;
     }
 
-    .capa-projeto img {
-        width: 100%;
-        height: auto;
-        display: block;
+    .botoes-projeto a {
+        flex: 1;
+        text-align: center;
     }
 
-    .botoes-projeto {
-        display: flex;
-        flex-wrap: wrap;
-        gap: 10px;
+}
+
+/* CELULARES MUITO PEQUENOS */
+
+@media (max-width: 340px) {
+
+    .habilidades-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .projeto,
+    .projeto img {
+        transition: none;
+    }
+
+    .projeto:hover,
+    .projeto:hover img {
+        transform: none;
     }
 
 }
