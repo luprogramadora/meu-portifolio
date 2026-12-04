@@ -697,3 +697,128 @@ body {
     }
 
 }
+
+/* CONTATOS PROFISSIONAIS */
+
+#contato {
+    padding: 80px 20px;
+    text-align: center;
+    background: radial-gradient(
+        ellipse at center,
+        #211936,
+        #11121c 75%
+    );
+}
+
+.contato-destaque {
+    color: #a78bfa;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+#contato h2 {
+    font-size: clamp(30px, 5vw, 42px);
+    color: #c4b5fd;
+    margin: 15px 0;
+}
+
+.descricao-contato {
+    max-width: 600px;
+    margin: 20px auto 40px;
+    color: #cbd5e1;
+    line-height: 1.8;
+}
+
+.contatos-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contato-card {
+    background: linear-gradient(
+        145deg, #1b1e32, #141626
+    );
+    border: 1px solid #6650a4;
+    border-radius: 20px;
+    padding: 30px 15px;
+    text-decoration: none;
+    color: #f5f5f5;
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.contato-card i {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.contato-card h3 {
+    font-size: 20px;
+    margin: 10px 0;
+}
+
+.contato-card p {
+    color: #94a3b8;
+    font-size: 13px;
+}
+
+.contato-card:hover {
+    transform: translateY(-8px);
+    border-color: #c084fc;
+    box-shadow: 0 0 25px #9333ea55;
+}
+
+/* CORES DOS ÍCONES */
+
+.contato-card.whatsapp i {
+    color: #25d366;
+}
+
+.contato-card.linkedin i {
+    color: #60a5fa;
+}
+
+.contato-card.github i {
+    color: #ffffff;
+}
+
+.contato-card.email i {
+    color: #c084fc;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .contatos-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .contato-card {
+        padding: 25px 10px;
+    }
+
+    .contato-card h3 {
+        font-size: 17px;
+    }
+
+    #contato {
+        padding: 50px 15px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .contato-card {
+        transition: none;
+    }
+
+    .contato-card:hover {
+        transform: none;
+    }
+}
