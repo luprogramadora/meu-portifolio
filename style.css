@@ -685,3 +685,37 @@ body {
     }
 
 }
+/* PROJETOS RESPONSIVOS */
+
+@media (max-width: 768px) {
+
+    .projetos-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .projeto {
+        width: 100%;
+        max-width: 100%;
+        box-sizing: border-box;
+        padding: 20px;
+    }
+
+    .capa-projeto {
+        width: 100%;
+    }
+
+    .capa-projeto img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .botoes-projeto {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+}
